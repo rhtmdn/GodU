@@ -9,7 +9,11 @@
       "Bash(npx create-next-app@latest trading-dashboard --ts --tailwind --eslint --app --src-dir --no-git --import-alias \"@/*\" --turbopack)",
       "Bash(npm i lightweight-charts react-grid-layout zustand swr dexie dexie-react-hooks date-fns zod uuid next-themes lucide-react)",
       "Bash(npm i -D @types/react-grid-layout @types/uuid)",
-      "Bash(npx shadcn@latest init -d --force)"
+      "Bash(npx shadcn@latest init -d --force)",
+      "Bash(npx shadcn@latest add input dialog tabs table select card badge tooltip popover sheet textarea dropdown-menu separator scroll-area -y)",
+      "Bash(node -e \"const rgl = require\\(''react-grid-layout''\\); console.log\\(Object.keys\\(rgl\\)\\)\")",
+      "Bash(npx next build)",
+      "mcp__Claude_Preview__preview_start"
     ]
   }
 }
